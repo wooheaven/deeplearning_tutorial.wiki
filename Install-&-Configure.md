@@ -36,9 +36,7 @@ https://docs.docker.com/docker-for-mac/
     $ docker images
     REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 
-    $ service docker status
-    -bash: service: command not found
-    rwooui-MacBook-Pro:~ rwoo$ docker info
+    $ docker info
     Containers: 0
      Running: 0
      Paused: 0
