@@ -1,4 +1,3 @@
-# 3 Install Tensorflow with docker (CPU Binary image plus source code)
 https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#docker-installation
 
     $ docker pull gcr.io/tensorflow/tensorflow:latest-devel
