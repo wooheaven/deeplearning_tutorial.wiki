@@ -114,3 +114,9 @@ https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#docker-insta
     $ docker ps
     CONTAINER ID        IMAGE                                       COMMAND             CREATED             STATUS              PORTS                              NAMES
     0ff1a7fde370        gcr.io/tensorflow/tensorflow:latest-devel   "/bin/bash"         5 minutes ago       Up 5 minutes        6006/tcp, 0.0.0.0:8888->8888/tcp   tensorflow
+
+    $ docker exec -it tensorflow bash
+    
+    root@0ff1a7fde370:~# ps -a
+      PID TTY          TIME CMD
+       30 ?        00:00:00 ps
