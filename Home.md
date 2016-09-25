@@ -1,3 +1,5 @@
 Welcome to the deeplearning_tutorial wiki!
 
 I will make some notes.
+
+[1](https://github.com/wooheaven/deeplearning_tutorial/wiki/1-Remove-boot2docker---docker-on-OSX-10.11.6)
